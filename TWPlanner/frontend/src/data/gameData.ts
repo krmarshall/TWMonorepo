@@ -37,7 +37,7 @@ const gameData: { [key: string]: GameDataInterface } = {
     image: gameImages['vanilla3'],
     factions: factions,
     characters: vanilla3CharactersMemes,
-    updated: 'Nov 3 2026 (9.0.5)',
+    updated: 'Dec 8 2026 (9.0.6)',
     category: 'Base',
   },
   sfo3: {
